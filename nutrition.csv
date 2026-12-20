@@ -1,0 +1,99 @@
+food,kcal,protein,carbs,fat,serving_g,source,match,usda_description
+pizza,268.0,10.4,29.0,12.3,200.0,USDA SR Legacy FDC 170317,direct,Pizza; cheese topping; regular crust; frozen; cooked
+hamburger,263.0,13.3,29.6,10.2,200.0,USDA SR Legacy FDC 170694,direct,Fast foods; hamburger; single; regular patty; with condiments
+french_fries,312.0,3.4,41.4,14.7,150.0,USDA SR Legacy FDC 170698,direct,Fast foods; potato; french fried in vegetable oil
+fried_rice,174.0,4.0,32.8,3.0,300.0,USDA SR Legacy FDC 167668,closest,Restaurant; Chinese; fried rice; without meat
+sushi,150.0,6.0,28.0,1.0,200.0,Estimate (no matching USDA entry),estimate,
+ramen,90.0,4.0,12.0,3.0,450.0,Estimate (no matching USDA entry),estimate,
+spaghetti_bolognese,121.0,5.8,16.4,3.6,300.0,USDA SR Legacy FDC 167680,direct,Restaurant; Italian; spaghetti with meat sauce
+caesar_salad,150.0,5.0,6.0,12.0,200.0,Estimate (no matching USDA entry),estimate,
+ice_cream,207.0,3.5,23.6,11.0,130.0,USDA SR Legacy FDC 167575,direct,Ice creams; vanilla
+chocolate_cake,389.0,3.5,52.8,20.0,100.0,USDA SR Legacy FDC 174934,direct,Cake; chocolate; commercially prepared with chocolate frosting; in-store bakery
+pancakes,227.0,6.4,28.3,9.7,150.0,USDA SR Legacy FDC 175009,direct,Pancakes; plain; prepared from recipe
+club_sandwich,220.0,12.0,19.0,11.0,250.0,Estimate (no matching USDA entry),estimate,
+hot_dog,250.0,10.0,20.0,15.0,150.0,Estimate (no matching USDA entry),estimate,
+omelette,154.0,10.6,0.6,11.7,150.0,USDA SR Legacy FDC 172185,direct,Egg; whole; cooked; omelet
+donuts,421.0,6.1,47.9,22.7,70.0,USDA SR Legacy FDC 172758,direct,Doughnuts; yeast-leavened; glazed; enriched (includes honey buns)
+apple_pie,265.0,2.4,37.1,12.5,120.0,USDA SR Legacy FDC 175012,direct,Pie; apple; prepared from recipe
+steak,264.0,26.4,0.0,16.8,200.0,USDA SR Legacy FDC 169539,closest,"Beef; loin; top loin; separable lean and fat; trimmed to 1/8"" fat; all grades; cooked; grilled"
+waffles,298.0,6.7,45.4,9.9,120.0,USDA SR Legacy FDC 167519,closest,Waffle; plain; frozen; ready-to-heat; microwave
+fried_calamari,175.0,17.9,7.8,7.5,150.0,USDA SR Legacy FDC 171982,direct,Mollusks; squid; mixed species; cooked; fried
+guacamole,160.0,2.0,9.0,15.0,100.0,Estimate (no matching USDA entry),estimate,
+boiled_egg,155.0,12.6,1.1,10.6,100.0,USDA SR Legacy FDC 173424,direct,Egg; whole; cooked; hard-boiled
+fried_egg,196.0,13.6,0.8,14.8,100.0,USDA SR Legacy FDC 173423,direct,Egg; whole; cooked; fried
+apple,52.0,0.3,13.8,0.2,180.0,USDA SR Legacy FDC 171688,direct,Apples; raw; with skin (Includes foods for USDA's Food Distribution Program)
+banana,89.0,1.1,22.8,0.3,120.0,USDA SR Legacy FDC 173944,direct,Bananas; raw
+orange,47.0,0.9,11.8,0.1,150.0,USDA SR Legacy FDC 169097,direct,Oranges; raw; all commercial varieties
+watermelon,30.0,0.6,7.6,0.2,300.0,USDA SR Legacy FDC 167765,direct,Watermelon; raw
+grapes,69.0,0.7,18.1,0.2,100.0,USDA SR Legacy FDC 174683,direct,Grapes; red or green (European type; such as Thompson seedless); raw
+mango,60.0,0.8,15.0,0.4,200.0,USDA SR Legacy FDC 169910,direct,Mangos; raw
+strawberries,32.0,0.7,7.7,0.3,150.0,USDA SR Legacy FDC 167762,direct,Strawberries; raw
+pineapple,50.0,0.5,13.1,0.1,150.0,USDA SR Legacy FDC 169124,direct,Pineapple; raw; all varieties
+papaya,43.0,0.5,10.8,0.3,200.0,USDA SR Legacy FDC 169926,direct,Papayas; raw
+avocado,160.0,2.0,8.5,14.7,150.0,USDA SR Legacy FDC 171705,direct,Avocados; raw; all commercial varieties
+fruit_salad,50.0,0.5,13.0,0.0,150.0,USDA SR Legacy FDC 174670,closest,Fruit salad; (peach and pear and apricot and pineapple and cherry); canned; juice pack; solids and liquids
+white_rice,130.0,2.7,28.2,0.3,200.0,USDA SR Legacy FDC 168878,direct,Rice; white; long-grain; regular; enriched; cooked
+brown_rice,123.0,2.7,25.6,1.0,200.0,USDA SR Legacy FDC 169704,direct,Rice; brown; long-grain; cooked (Includes foods for USDA's Food Distribution Program)
+bread_white,266.0,8.8,49.4,3.3,60.0,USDA SR Legacy FDC 174924,direct,Bread; white; commercially prepared (includes soft bread crumbs)
+oatmeal,71.0,2.5,12.0,1.5,250.0,USDA SR Legacy FDC 173905,direct,Cereals; oats; regular and quick; unenriched; cooked with water (includes boiling and microwaving); without sa
+cornflakes,384.0,5.9,88.0,0.9,40.0,USDA SR Legacy FDC 174648,direct,Cereals ready-to-eat; RALSTON Corn Flakes
+noodles_cooked,138.0,4.5,25.2,2.1,200.0,USDA SR Legacy FDC 168919,closest,Noodles; egg; cooked; enriched; with added salt
+pasta_plain,158.0,5.8,30.9,0.9,200.0,USDA SR Legacy FDC 169737,direct,Pasta; cooked; enriched; without added salt
+potato_boiled,87.0,1.9,20.1,0.1,170.0,USDA SR Legacy FDC 170438,direct,Potatoes; boiled; cooked in skin; flesh; without salt
+mashed_potato,113.0,1.9,16.8,4.2,200.0,USDA SR Legacy FDC 168555,direct,Potatoes; mashed; home-prepared; whole milk and butter added
+sweet_potato,90.0,2.0,20.7,0.2,150.0,USDA SR Legacy FDC 168483,direct,Sweet potato; cooked; baked in skin; flesh; without salt
+chicken_breast,165.0,31.0,0.0,3.6,150.0,USDA SR Legacy FDC 171477,direct,Chicken; broilers or fryers; breast; meat only; cooked; roasted
+fried_chicken,222.0,31.8,1.6,8.9,150.0,USDA SR Legacy FDC 171476,direct,Chicken; broilers or fryers; breast; meat and skin; cooked; fried; flour
+salmon,206.0,22.1,0.0,12.4,150.0,USDA SR Legacy FDC 175168,direct,Fish; salmon; Atlantic; farmed; cooked; dry heat
+grilled_white_fish,105.0,22.8,0.0,0.9,150.0,USDA SR Legacy FDC 171956,closest,Fish; cod; Atlantic; cooked; dry heat
+shrimp,119.0,22.8,1.5,1.7,100.0,USDA SR Legacy FDC 171971,direct,Crustaceans; shrimp; mixed species; cooked; moist heat (may contain additives to retain moisture)
+tofu,76.0,8.1,1.9,4.8,120.0,USDA SR Legacy FDC 172476,direct,Tofu; raw; regular; prepared with calcium sulfate
+beans_cooked,127.0,8.7,22.8,0.5,150.0,USDA SR Legacy FDC 175194,direct,Beans; kidney; red; mature seeds; cooked; boiled; without salt
+lentils,116.0,9.0,20.1,0.4,150.0,USDA SR Legacy FDC 172421,direct,Lentils; mature seeds; cooked; boiled; without salt
+mixed_salad_greens,17.0,1.2,3.3,0.3,150.0,USDA SR Legacy FDC 169247,closest,Lettuce; cos or romaine; raw
+broccoli,35.0,2.4,7.2,0.4,100.0,USDA SR Legacy FDC 169967,direct,Broccoli; cooked; boiled; drained; without salt
+carrot,41.0,0.9,9.6,0.2,80.0,USDA SR Legacy FDC 170393,direct,Carrots; raw
+tomato,18.0,0.9,3.9,0.2,120.0,USDA SR Legacy FDC 170457,direct,Tomatoes; red; ripe; raw; year round average
+cucumber,15.0,0.6,3.6,0.1,100.0,USDA SR Legacy FDC 168409,direct,Cucumber; with peel; raw
+corn,96.0,3.4,21.0,1.5,100.0,USDA SR Legacy FDC 169999,direct,Corn; sweet; yellow; cooked; boiled; drained; without salt
+milk,61.0,3.2,4.8,3.2,250.0,USDA SR Legacy FDC 171265,direct,Milk; whole; 3.25% milkfat; with added vitamin D
+yogurt,61.0,3.5,4.7,3.2,150.0,USDA SR Legacy FDC 171284,direct,Yogurt; plain; whole milk
+cheese,403.0,22.9,3.4,33.3,30.0,USDA SR Legacy FDC 173414,direct,Cheese; cheddar (Includes foods for USDA's Food Distribution Program)
+peanut_butter,598.0,22.2,22.3,51.4,16.0,USDA SR Legacy FDC 174266,direct,Peanut butter; smooth style; with salt (Includes foods for USDA's Food Distribution Program)
+almonds,579.0,21.2,21.6,49.9,28.0,USDA SR Legacy FDC 170567,direct,Nuts; almonds
+potato_chips,532.0,6.4,53.8,34.0,30.0,USDA SR Legacy FDC 169677,direct,Snacks; potato chips; plain; salted
+chocolate_bar,535.0,7.6,59.4,29.7,40.0,USDA SR Legacy FDC 167587,direct,Candies; milk chocolate
+cookies,492.0,5.1,65.4,24.7,30.0,USDA SR Legacy FDC 172716,direct,Cookies; chocolate chip; commercially prepared; regular; higher fat; enriched
+popcorn,387.0,12.9,77.8,4.5,30.0,USDA SR Legacy FDC 167959,direct,Snacks; popcorn; air-popped
+sandwich,230.0,12.0,26.0,8.0,180.0,Estimate (no matching USDA entry),estimate,
+burrito,209.0,7.4,31.2,6.0,250.0,USDA SR Legacy FDC 170734,closest,TACO BELL; Bean Burrito
+tacos,219.0,12.6,17.9,10.8,100.0,USDA SR Legacy FDC 167658,closest,Restaurant; Mexican; soft taco with ground beef; cheese and lettuce
+dumplings,170.0,7.0,22.0,6.0,150.0,Estimate (no matching USDA entry),estimate,
+spring_rolls,250.0,8.3,27.3,11.9,100.0,USDA SR Legacy FDC 167667,closest,Restaurant; Chinese; egg rolls; assorted
+chicken_curry,150.0,12.0,5.0,9.0,250.0,Estimate (no matching USDA entry),estimate,
+chicken_soup,24.0,1.2,3.0,0.8,300.0,USDA SR Legacy FDC 172909,closest,Soup; chicken noodle; canned; prepared with equal volume water
+orange_juice,45.0,0.7,10.4,0.2,250.0,USDA SR Legacy FDC 169098,direct,Orange juice; raw (Includes foods for USDA's Food Distribution Program)
+soft_drink,42.0,0.0,10.4,0.2,330.0,USDA SR Legacy FDC 174852,direct,Beverages; carbonated; cola; regular
+latte,56.0,3.0,5.0,3.0,300.0,Estimate (no matching USDA entry),estimate,
+milk_tea,50.0,1.0,9.0,1.2,350.0,Estimate (no matching USDA entry),estimate,
+chicken_wings,321.0,26.1,2.4,22.2,120.0,USDA SR Legacy FDC 173629,direct,Chicken; broilers or fryers; wing; meat and skin; cooked; fried; flour
+lasagna,135.0,7.3,15.4,4.9,250.0,USDA SR Legacy FDC 172114,closest,Lasagna with meat sauce; frozen; prepared
+cheesecake,321.0,5.5,25.5,22.5,120.0,USDA SR Legacy FDC 172711,direct,Cake; cheesecake; commercially prepared
+nachos,343.0,4.3,34.9,21.5,150.0,USDA SR Legacy FDC 170291,direct,Fast foods; nachos; with cheese
+onion_rings,356.0,4.9,40.7,19.3,100.0,USDA SR Legacy FDC 169027,direct,Restaurant; family style; onion rings
+pad_thai,160.0,7.0,20.0,6.0,300.0,Estimate (no matching USDA entry),estimate,
+peach,39.0,0.9,9.5,0.2,150.0,USDA SR Legacy FDC 169928,direct,Peaches; yellow; raw
+nasi_lemak,195,4.5,25,8.5,330.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+roti_canai,325,7,42,14,90.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+char_kuey_teow,175,6,22,7,350.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+mee_goreng,160,5,21,6,350.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+nasi_goreng,170,5,24,6,300.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+satay,200,20,5,11,100.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+laksa,110,5,11,5,450.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+chicken_rice,172,8,26,4.3,350.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+teh_tarik,55,1.5,8,1.8,250.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+cendol,120,1,20,4,300.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+curry_puff,275,5,30,15,60.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+wantan_mee,130,6,20,3,350.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+beef_rendang,220,20,5,13,100.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
+bak_kut_teh,65,6,1,4,450.0,Estimate (typical Malaysian dish; approximate average; not from USDA),estimate,
