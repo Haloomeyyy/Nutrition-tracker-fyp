@@ -1,4 +1,4 @@
-"""FYP NutriTracker web server (FastAPI). Run with:  python -m uvicorn server:app --host 0.0.0.0 --port 8000"""
+
 import hashlib
 from datetime import date, datetime, timedelta
 from typing import Optional

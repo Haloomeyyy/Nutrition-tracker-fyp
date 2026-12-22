@@ -1,12 +1,4 @@
-"""Evaluation report for FYP NutriTracker, built from real app usage.
 
-Usage (from the project folder):
-    python evaluate.py                 # reads app.db, writes the folder  evaluation_output/
-    python evaluate.py path/to/app.db  # use a different database file
-
-Writes tables (CSV + a ready-to-read summary.md) and charts (PNG) you can drop into the report.
-Usernames are replaced by User1, User2... so the output contains no personal data.
-"""
 import os
 import sqlite3
 import sys

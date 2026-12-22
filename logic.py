@@ -1,4 +1,4 @@
-"""Calculations and local database for the app. No Streamlit code here."""
+
 import sqlite3
 from datetime import date, datetime
 

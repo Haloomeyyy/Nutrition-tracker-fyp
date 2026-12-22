@@ -1,9 +1,3 @@
-"""Simple, transparent health score (0-100) for each food, worked out from nutrition.csv.
-
-This is NOT a clinical score (it is not Nutri-Score). The table only has calories, protein,
-carbs and fat per 100 g, so it cannot see sugar, salt or fibre. A few short lists below add a
-small, fixed adjustment for those. Everything is per 100 g of the food.
-"""
 
 SWEET = {"soft_drink", "orange_juice", "milk_tea", "teh_tarik", "latte", "cendol", "ice_cream", "chocolate_bar",
          "cookies", "cheesecake", "donuts", "chocolate_cake", "apple_pie", "pancakes", "waffles"}   # lots of added sugar: -15
